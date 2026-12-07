@@ -360,9 +360,9 @@
 
   <script>
     // ==========================================
-    // 【三、後端 API 串接規格】嚴格鎖定變數名稱
+    // 【三、後端 API 串接規格】已更新為指定的 GAS 網址
     // ==========================================
-    const GAS_API_URL = "https://script.google.com/macros/s/AKfycbxxVkWHshShDN0GSsxeLHQVRov0YH279ou9ugZ92iLLamo_voMMmErZRqBIFMVQFr4bXQ/exec";
+    const GAS_API_URL = "https://script.google.com/macros/s/AKfycbz5bcUmnhBySzoM1ZwxfJqG_SPQ6mkpBmNLiTghvRmQP9OiXInDE9mYscIryBoBECmn3A/exec";
 
     // 全域狀態管理
     let map = null;
@@ -840,7 +840,6 @@
         if (signature === lastPinsSignature) return;
         lastPinsSignature = signature;
 
-        // 若目前正有開啟的 Popup，先暫不強制重建或視情況更新
         pinLayers.forEach((layer) => map.removeLayer(layer));
         pinLayers = [];
 
