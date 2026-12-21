@@ -14,11 +14,12 @@
             --bg-color: #f4f1ea;            /* 燕麥奶底色 */
             --primary-pink: #d4a3a3;        /* 乾燥玫瑰粉 */
             --primary-yellow: #d9b88f;      /* 燕麥暖杏 */
-            --primary-purple: #b5a7be;      /* 煙燻香芋紫 */
+            --primary-purple: #b5a7be;      /* 煙燻芋紫 */
             --primary-blue: #9bb1bd;        /* 霧霾灰藍 */
             --primary-green: #a3b18a;       /* 鼠尾草綠 */
             --primary-terracotta: #c69376;  /* 焦糖陶土 */
             --primary-berry: #b88b96;       /* 煙燻莓果 */
+            --primary-denim: #7b8fa6;       /* 牛仔深藍 */
             --text-dark: #4a4a48;           /* 炭灰深褐 */
             --text-muted: #7f7f7a;          /* 暖灰次要文字 */
             --card-locked-bg: #e6e3dc;      /* 鎖定卡片底色 */
@@ -257,7 +258,7 @@
         }
         .level-card.w2 .card-title { color: #3d5159; }
 
-        /* 關卡3主題色彩：煙燻香芋紫 */
+        /* 關卡3主題色彩：煙燻芋紫 */
         .level-card.w3 {
             background: linear-gradient(135deg, #fcfaf7 55%, #ece8f0);
             border-color: #cbc2d4;
@@ -316,6 +317,18 @@
             color: #8c5865;
         }
         .level-card.w7 .card-title { color: #54323b; }
+
+        /* 關卡8主題色彩：牛仔深藍 */
+        .level-card.w8 {
+            background: linear-gradient(135deg, #fcfaf7 55%, #e6ecf2);
+            border-color: #b7c5d4;
+            box-shadow: 0 10px 20px rgba(123, 143, 166, 0.18), 0 6px 0px #96a8bd;
+        }
+        .level-card.w8 .level-number {
+            background: #d9e2ec;
+            color: #4f647a;
+        }
+        .level-card.w8 .card-title { color: #314050; }
         
         /* 滑光微效 (Shimmer Animation) */
         .level-card.unlocked::before {
@@ -367,6 +380,10 @@
 
         .level-card.w7:hover {
             box-shadow: 0 18px 30px rgba(184, 139, 150, 0.32), 0 10px 0px #bfa0a8;
+        }
+
+        .level-card.w8:hover {
+            ox-shadow: 0 18px 30px rgba(123, 143, 166, 0.32), 0 10px 0px #96a8bd;
         }
         
         .level-card.unlocked:hover::before {
@@ -475,16 +492,16 @@
             <div class="avatar-wrapper">
                 <!-- 大頭貼背景也同步調整為莫蘭迪霧藍 (#c5d5dc) -->
                 <img class="avatar-img" src="https://api.dicebear.com/7.x/bottts/svg?seed=CuteStudent&backgroundColor=c5d5dc" alt="我的大頭貼" onerror="this.src='https://placehold.co/120x120/dec3c3/664444?text=Avatar'">
-                <div class="level-badge">LV. 6</div>
+                <div class="level-badge">LV. 8</div>
             </div>
             <h1 class="user-name">我的程式闖關作品集</h1>
             <p class="user-subtitle">網頁程式設計課 ‧ 任務挑戰中 🚀</p>
 
             <!-- 闖關進度條 -->
             <div class="progress-box">
-                <div class="progress-bar" style="width: 43.75%;"></div>
+                <div class="progress-bar" style="width: 50%;"></div>
             </div>
-            <div class="progress-text">關卡解鎖進度：7 / 16 (43.75%)</div>
+            <div class="progress-text">關卡解鎖進度：8 / 16 (50%)</div>
         </header>
 
         <!-- 16 個任務關卡網格 -->
